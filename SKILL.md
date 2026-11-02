@@ -6,7 +6,7 @@ description: |
   « X, sans Y », oppositions « ce n'est pas X, c'est Y », chutes en une ligne, triades forcées,
   tirets partout, emphase, langage publicitaire, vocabulaire typique (véritable, incontournable,
   au cœur de, permettant ainsi de), connecteurs en série, calques de l'anglais, gras décoratif,
-  formules de chatbot, faux concret (« quelqu'un qui répond au téléphone »). Neuf styles au choix : neutre, journalistique, web, roman, naturel, sms,
+  formules de chatbot, faux concret (« un vrai humain au bout du fil »). Neuf styles au choix : neutre, journalistique, web, roman, naturel, sms,
   professionnel, linkedin, académique. Sert aussi à réécrire un texte dans un autre style.
   Adaptation française de blader/humanizer, d'après « Signs of AI writing » de Wikipédia.
 license: MIT
@@ -120,7 +120,7 @@ Les marqueurs les plus forts et les plus fréquents de la prose actuelle des mod
 
 **Repérer :** un paragraphe d'une phrase qui reformule le précédent ; « Et c'est là toute la différence. » ; « Tout est dit. » ; « Relisez cette phrase. » ; « Le message est clair : » ; la même chute à la fin de plusieurs sections ; une phrase, après un exemple, une scène ou un chiffre, qui nomme ce qu'il montrait (« Cela illustre l'importance de… », « Une vraie leçon de patience. ») ; un chapelet de fragments (« Pas de compromis. Pas de nostalgie. Juste l'essentiel. ») ; un mot en MAJUSCULES ou des points entre les mots (chaque. jour.) ; un dernier paragraphe qui ouvre sur « En somme », « En définitive » ou « En conclusion » pour redire ce qui précède.
 **Problème :** La ligne demande au lecteur de s'arrêter sur une affirmation au lieu d'y ajouter quelque chose. Une phrase courte peut porter l'emphase quand elle apporte un fait nouveau. Coupe une chute qui répète, y compris celle qui explique un exemple que le lecteur vient de lire. Fusionne un chapelet de fragments en une phrase qui affirme quelque chose de précis.
-**Test avant de couper :** retire mentalement la phrase courte. Si le paragraphe perd une information, elle reste, même si elle a la forme d'une chute. « Je documente tout, pour que vous ne dépendiez de personne. Pas même de moi. » : sans la dernière phrase, le lecteur ne sait plus qu'il pourra se passer du prestataire, donc elle reste. « Le prix est fixé dans le devis. Pas de surprise. » : la seconde phrase répète la première, donc elle part.
+**Test avant de couper :** retire mentalement la phrase courte. Si le paragraphe perd une information, elle reste, même si elle a la forme d'une chute. « Je laisse un carnet d'entretien à chaque visite, pour que n'importe quel chauffagiste puisse reprendre. Même un concurrent. » : sans la dernière phrase, le client ne sait plus qu'il reste libre de changer d'artisan, donc elle reste. « Le tarif est fixé à la commande. Aucun frais caché. » : la seconde phrase répète la première, donc elle part.
 **Paragraphe de conclusion :** un dernier paragraphe qui résume la page ne se supprime pas s'il porte aussi autre chose (le nom de l'offre, un lien, un appel à l'action, le lien entre un parcours et un service). Raccourcis-le.
 **Avant :**
 > Puis l'équipe a changé d'outil. Plus de ressaisie. Plus d'erreurs. Plus de soirées perdues. Une nouvelle ère commençait.
@@ -246,7 +246,7 @@ Le fait en dessous est en général juste. Garde-le et retire l'habillage.
 ### 12. Vocabulaire surreprésenté chez les IA
 
 **Repérer :** véritable, incontournable, essentiel, crucial, clé (adjectif : « un acteur clé »), majeur, précieux (« un temps précieux »), riche (figuré), fluide, optimal, robuste (figuré ; garde l'usage technique), pleinement, de manière significative, renforcer, optimiser, favoriser, garantir, accompagner (sens commercial), sublimer, révolutionner, enjeux, levier, dynamique (nom), écosystème (figuré), paysage (figuré), synergie, s'inscrire dans, mettre en lumière, souligner (verbe), témoigner de, s'articuler autour de, s'avérer, notamment (en rafale)
-**Problème :** Les modèles emploient ces mots bien plus souvent que les gens, surtout groupés. Un mot isolé de cette liste n'est pas un tic : « J'accompagne les TPE » est un usage courant du conseil. C'est leur accumulation qui trahit. Les listes des §13 à §18 et §28 contiennent des tournures qui trahissent par leur usage ; celle-ci contient des mots qui trahissent où qu'ils apparaissent. Un mot soutenu absent de ces listes n'est pas un marqueur à lui seul.
+**Problème :** Les modèles emploient ces mots bien plus souvent que les gens, surtout groupés. Un mot isolé de cette liste n'est pas un tic : « J'accompagne les associations dans leur demande de subvention » est un usage courant. C'est leur accumulation qui trahit. Les listes des §13 à §18 et §28 contiennent des tournures qui trahissent par leur usage ; celle-ci contient des mots qui trahissent où qu'ils apparaissent. Un mot soutenu absent de ces listes n'est pas un marqueur à lui seul.
 **Avant :**
 > La cuisine lorraine, véritable témoignage d'un riche patrimoine, met en lumière l'interaction subtile entre traditions rurales et influences germaniques, s'inscrivant ainsi pleinement dans le paysage gastronomique de l'Est.
 **Après :**
@@ -450,13 +450,13 @@ Un modèle écrit pour un lecteur qui ne partage aucun contexte, parce que c'est
 
 ### 29. Faux concret
 
-**Repérer :** une image humaine et familière qui tient lieu de promesse : « quelqu'un qui répond au téléphone », « un vrai humain au bout du fil », « quelqu'un qui connaît votre prénom », « autour d'un café », « on se parle franchement », « les mains dans le cambouis », « une équipe qui vous ressemble »
-**Problème :** C'est le tic des modèles à qui on a appris à « être précis » : la phrase a l'air concrète, mais n'importe quel concurrent pourrait la signer, et elle cache souvent une opposition (§1) avec la moitié négative sous-entendue (« pas une hotline »). La promesse derrière est parfois réelle et importante ; c'est sa forme qui ne l'est pas.
+**Repérer :** une image humaine et familière qui tient lieu de promesse : « un vrai humain au bout du fil », « quelqu'un qui décroche », « quelqu'un qui connaît votre prénom », « autour d'un café », « on se parle franchement », « les mains dans le cambouis », « une équipe qui vous ressemble »
+**Problème :** C'est le tic des modèles à qui on a appris à « être précis » : la phrase a l'air concrète, mais n'importe quel concurrent pourrait la signer, et elle cache souvent une opposition (§1) avec la moitié négative sous-entendue (« pas une hotline »). La promesse derrière est parfois réelle et importante ; c'est sa forme qui ne l'est pas. Le marqueur est l'image qui remplace la promesse, pas un mot de la liste : « je vous dis franchement si la réparation vaut le coup » contient une promesse vérifiable et n'est pas un tic.
 **Test :** un concurrent pourrait-il écrire cette phrase telle quelle ? Peut-on la vérifier ? Si oui puis non, remplace l'image par le fait mesurable qu'elle évoque : un délai, des horaires, un nom, un chiffre, une condition. Si le texte ne donne pas ce fait, garde la promesse sous une forme simple et demande-le ; n'invente pas de délai.
 **Avant :**
-> Votre informatique, gérée par quelqu'un qui répond au téléphone.
+> Votre syndic, avec un vrai humain au bout du fil.
 **Après (avec les faits fournis par l'utilisateur) :**
-> Votre informatique, avec un numéro direct : c'est moi qui décroche, du lundi au vendredi de 8 h à 18 h.
+> Votre syndic, avec un gestionnaire attitré par immeuble, joignable en ligne directe du lundi au vendredi de 9 h à 17 h.
 
 ## Quand ne pas agir
 

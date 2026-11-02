@@ -31,7 +31,7 @@ Le skill sait aussi changer de style : « fais-en un post LinkedIn », « rééc
 - §11 ajoute la fausse agentivité (« la solution permet de », « les données révèlent »), reprise de stop-ai-slop-jp.
 - §15 vise les participes présents plaqués (« …, permettant ainsi de »).
 - §21 « Typographie anglaise dans un texte français » remplace la règle sur les guillemets courbes, qui serait fausse en français.
-- §27 Connecteurs logiques en série. §28 Calques de l'anglais. §29 Faux concret : l'image humaine que n'importe quel concurrent pourrait signer (« quelqu'un qui répond au téléphone »).
+- §27 Connecteurs logiques en série. §28 Calques de l'anglais. §29 Faux concret : l'image humaine que n'importe quel concurrent pourrait signer (« un vrai humain au bout du fil »).
 
 ## Installation
 

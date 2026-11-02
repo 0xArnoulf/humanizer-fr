@@ -31,7 +31,7 @@ Le titre principal (h1) est lu en premier, souvent seul. Il doit dire ce que c'e
 ## Ce qui change par rapport aux motifs
 
 - §1 : le slogan « X, sans Y » est le tic principal de ce genre, mais applique d'abord le test du §1. « Une boutique en ligne qui vous appartient, sans abonnement mensuel » décrit une condition de l'offre : garde-le. Pour un vrai slogan creux, suis les règles du haut de page ci-dessus.
-- **Jargon de la cible et mots-clés.** Garde les termes du métier que la cible emploie et tape dans un moteur de recherche (« marque blanche », « au pixel près », « transformation numérique », « TVA intracommunautaire »), même s'ils ressemblent à du vocabulaire à la mode. Si deux formules disent la même chose, supprime la moins recherchée.
+- **Jargon de la cible et mots-clés.** Garde les termes du métier que la cible emploie et tape dans un moteur de recherche (« infogérance », « tiers payant », « monte-meubles », « TVA intracommunautaire »), même s'ils ressemblent à du vocabulaire à la mode. Si deux formules disent la même chose, supprime la moins recherchée.
 - §29 : le faux concret est très fréquent dans les arguments de proximité (« un vrai humain au bout du fil »). Remplace-le par le délai, les horaires ou le nom qu'il évoque.
 - §19 : le gras, les listes à puces et les tableaux sont des repères visuels utiles sur le web. Garde-les quand ils aident à parcourir la page. Retire les étiquettes en gras qui répètent le contenu de la puce.
 - §10 : les libellés de menu et les titres courts peuvent être nominaux (« Tarifs », « Contact », « Nos réalisations »).
