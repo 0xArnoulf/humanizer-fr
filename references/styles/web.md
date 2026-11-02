@@ -25,7 +25,8 @@ Le titre principal (h1) est lu en premier, souvent seul. Il doit dire ce que c'e
 - **Réparti sur deux niveaux.** Le h1 porte le quoi (et le pour qui s'il tient) ou le bénéfice concret. Le sous-titre, en une ou deux phrases, porte le comment, la cible précise, la preuve. Ne tasse pas tout dans le h1.
 - **Pas une étiquette de référencement.** « Déménagement, garde-meubles et monte-meubles pour particuliers et entreprises à Lyon » est une balise `title`, pas une accroche : l'énumération des services et des cibles tue l'envie de lire.
 - **Le différenciateur reste.** Si le slogan essayait de porter une promesse propre à l'offre (« sans le dénaturer » : garder les éléments d'origine), rends-la concrète au lieu de la supprimer. Si tu ne sais pas ce qu'elle recouvre, demande.
-- **Du rythme permis.** Une accroche peut garder une tournure, un « vous », une ellipse, tant qu'elle contient un fait.
+- **Une phrase plutôt qu'un moule.** Le gabarit « Votre X, avec/sans/en Y » reste un tic même quand Y est un fait (§1). Préfère une phrase avec un sujet et un verbe : « Nous déménageons votre appartement en une journée » plutôt que « Votre déménagement, en une journée ».
+- **Du rythme permis.** Une accroche peut garder une tournure, un « vous », une question, tant qu'elle contient un fait et ne retombe pas dans le moule ci-dessus.
 - **Propose le couple.** Quand tu réécris un h1, propose le h1 et le sous-titre ensemble, et dis quel fait vient de la page et lequel il faut confirmer.
 
 ## Ce qui change par rapport aux motifs
@@ -66,7 +67,7 @@ Le titre principal (h1) est lu en premier, souvent seul. Il doit dire ce que c'e
 > Prêt à franchir le pas ? Contactez-nous dès aujourd'hui !
 
 **Après (avec les faits fournis par l'utilisateur) :**
-> # Déménageur à Lyon, en une journée
+> # Nous déménageons votre appartement lyonnais en une journée
 >
 > Pour les appartements jusqu'au T4 dans le Grand Lyon. Nous emballons, transportons et remontons vos meubles le jour même.
 >

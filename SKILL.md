@@ -96,6 +96,7 @@ Les marqueurs les plus forts et les plus fréquents de la prose actuelle des mod
 
 **Repérer :** ce n'est pas X, c'est Y ; pas seulement, pas simplement ou non pas X, mais Y ; plus qu'un X, un Y ; bien plus que ; la forme inversée « X plutôt que Y » ; l'opposition étalée sur deux phrases (« Cela ne veut pas dire X. Cela veut dire Y. ») ; la négation en queue de phrase (« …, sans prise de tête », « …, sans compromis », « …, zéro paperasse »).
 **Variante slogan :** [objet ou bénéfice], sans [douleur ou trahison]. « Votre déménagement à Lyon, sans le stress. » « Restaurer un moulin breton, sans le dénaturer. » Même famille : « X, autrement. » « X, tout simplement. » « X, en toute sérénité. » « X, mais en mieux. » C'est la sortie par défaut des modèles pour un titre, une accroche ou un nom de section.
+**Le moule, pas seulement le « sans » :** le gabarit est un groupe nominal sans verbe, une virgule, puis un complément accroché : « Votre X, sans Y », mais aussi « Votre X, avec Y », « Votre X, géré par Y », « X, en Z », « Votre X, notre Y ». Remplacer un Y vague par un fait précis ne suffit pas : « Votre informatique, avec une réponse sous 24 h » garde le moule et sonne toujours IA. Réécris en phrase avec un sujet et un verbe, qui dit qui fait quoi : « Je réponds à vos demandes informatiques sous 24 h ouvrées. » Un seul titre de ce moule sur une page peut passer ; un titre, un sous-titre et des intertitres qui le reprennent, non.
 **Problème :** La moitié négative nomme une chose que personne n'a affirmée, pour grossir la moitié positive. Elle ajoute du poids sans ajouter d'affirmation. Le slogan « sans Y » promet l'absence d'une gêne vague au lieu de dire ce qui est fait.
 **Test avant de corriger :** retire mentalement la moitié négative. Si la phrase perd une information (une cible, une condition, une étape de l'offre, une différence avec la pratique courante), la négation porte le sens : garde-la. « Une boutique en ligne qui vous appartient, sans abonnement mensuel » pose une condition de l'offre ; « Tester avec de vrais utilisateurs avant le lancement, pas après » contredit une habitude réelle. Ni l'un ni l'autre n'est un tic. Le tic, c'est un Y vague (le stress, la paperasse, la prise de tête, les compromis, « le dénaturer ») qui ne dit pas comment.
 **Correction :** Énonce l'idée directement. Pour un slogan, dis ce que le produit ou le service fait concrètement ; si le texte ne le dit nulle part, demande-le. Quand le Y vague portait quand même une promesse distinctive (« sans le dénaturer » promet de garder les éléments d'origine), garde cette promesse et rends-la concrète au lieu de la supprimer. Si le genre exige une accroche (titre de page, affiche), écris une accroche courte qui contient un fait précis, pas une étiquette de référencement : voir la fiche `web.md`.
@@ -456,7 +457,7 @@ Un modèle écrit pour un lecteur qui ne partage aucun contexte, parce que c'est
 **Avant :**
 > Votre syndic, avec un vrai humain au bout du fil.
 **Après (avec les faits fournis par l'utilisateur) :**
-> Votre syndic, avec un gestionnaire attitré par immeuble, joignable en ligne directe du lundi au vendredi de 9 h à 17 h.
+> Chaque immeuble a son gestionnaire attitré, joignable en ligne directe du lundi au vendredi de 9 h à 17 h.
 
 ## Quand ne pas agir
 
