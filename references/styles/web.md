@@ -23,14 +23,16 @@ Le titre principal (h1) est lu en premier, souvent seul. Il doit dire ce que c'e
 
 - **Court.** 60 caractères ou 8 à 10 mots au plus. Une réécriture plus longue que le slogan d'origine est presque toujours ratée.
 - **Réparti sur deux niveaux.** Le h1 porte le quoi (et le pour qui s'il tient) ou le bénéfice concret. Le sous-titre, en une ou deux phrases, porte le comment, la cible précise, la preuve. Ne tasse pas tout dans le h1.
-- **Pas une étiquette de référencement.** « Comptabilité, TVA et paie pour les PME et les frontaliers au Luxembourg » est une balise `title`, pas une accroche : l'énumération des services et des cibles tue l'envie de lire.
-- **Le différenciateur reste.** Si le slogan essayait de porter une promesse propre à l'offre (« sans la trahir » : respecter le bâti ancien), rends-la concrète au lieu de la supprimer. Si tu ne sais pas ce qu'elle recouvre, demande.
+- **Pas une étiquette de référencement.** « Déménagement, garde-meubles et monte-meubles pour particuliers et entreprises à Lyon » est une balise `title`, pas une accroche : l'énumération des services et des cibles tue l'envie de lire.
+- **Le différenciateur reste.** Si le slogan essayait de porter une promesse propre à l'offre (« sans le dénaturer » : garder les éléments d'origine), rends-la concrète au lieu de la supprimer. Si tu ne sais pas ce qu'elle recouvre, demande.
 - **Du rythme permis.** Une accroche peut garder une tournure, un « vous », une ellipse, tant qu'elle contient un fait.
 - **Propose le couple.** Quand tu réécris un h1, propose le h1 et le sous-titre ensemble, et dis quel fait vient de la page et lequel il faut confirmer.
 
 ## Ce qui change par rapport aux motifs
 
-- §1 : le slogan « X, sans Y » est le tic principal de ce genre, mais applique d'abord le test du §1. « Un service à vendre à vos clients, sans le réaliser vous-même » décrit l'offre : garde-le. Pour un vrai slogan creux, suis les règles du haut de page ci-dessus.
+- §1 : le slogan « X, sans Y » est le tic principal de ce genre, mais applique d'abord le test du §1. « Une boutique en ligne qui vous appartient, sans abonnement mensuel » décrit une condition de l'offre : garde-le. Pour un vrai slogan creux, suis les règles du haut de page ci-dessus.
+- **Jargon de la cible et mots-clés.** Garde les termes du métier que la cible emploie et tape dans un moteur de recherche (« marque blanche », « au pixel près », « transformation numérique », « TVA intracommunautaire »), même s'ils ressemblent à du vocabulaire à la mode. Si deux formules disent la même chose, supprime la moins recherchée.
+- §29 : le faux concret est très fréquent dans les arguments de proximité (« un vrai humain au bout du fil »). Remplace-le par le délai, les horaires ou le nom qu'il évoque.
 - §19 : le gras, les listes à puces et les tableaux sont des repères visuels utiles sur le web. Garde-les quand ils aident à parcourir la page. Retire les étiquettes en gras qui répètent le contenu de la puce.
 - §10 : les libellés de menu et les titres courts peuvent être nominaux (« Tarifs », « Contact », « Nos réalisations »).
 - §21 : typographie française soignée (guillemets « », espace avant les signes doubles).
@@ -52,27 +54,27 @@ Le titre principal (h1) est lu en premier, souvent seul. Il doit dire ce que c'e
 ## Avant / après
 
 **Avant :**
-> # Votre comptabilité au Luxembourg, sans la paperasse.
+> # Votre déménagement à Lyon, sans le stress.
 >
-> Découvrez un accompagnement personnalisé et des solutions sur-mesure, pensés pour vous permettre de vous concentrer sur l'essentiel : votre activité.
+> Découvrez un accompagnement personnalisé et des solutions sur-mesure, pensés pour vous permettre de vous concentrer sur l'essentiel : votre nouvelle vie.
 >
 > ## Pourquoi nous choisir ?
 > **Expertise** : Une équipe de passionnés à votre écoute.
 > **Réactivité** : Des réponses rapides à toutes vos questions.
-> **Sérénité** : Votre comptabilité entre de bonnes mains.
+> **Sérénité** : Vos biens entre de bonnes mains.
 >
-> Prêt à simplifier votre gestion ? Contactez-nous dès aujourd'hui !
+> Prêt à franchir le pas ? Contactez-nous dès aujourd'hui !
 
 **Après (avec les faits fournis par l'utilisateur) :**
-> # Votre comptable au Luxembourg
+> # Déménageur à Lyon, en une journée
 >
-> Pour les SARL et SA de moins de 20 salariés. Vous déposez vos factures en ligne, nous faisons la saisie, les déclarations de TVA et le bilan annuel.
+> Pour les appartements jusqu'au T4 dans le Grand Lyon. Nous emballons, transportons et remontons vos meubles le jour même.
 >
 > ## Comment ça marche
-> Vous déposez vos factures dans votre espace client. Un comptable les saisit sous cinq jours ouvrés et vous signale ce qui manque.
+> Un déménageur vient chiffrer le volume chez vous ou en visio. Vous recevez le devis sous 48 heures, au prix ferme.
 >
 > ## Tarifs
-> À partir de 190 € HT par mois, bilan compris.
+> À partir de 690 € TTC pour un T2, emballage compris.
 >
 > [Demander un devis]
 

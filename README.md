@@ -25,13 +25,13 @@ Le skill sait aussi changer de style : « fais-en un post LinkedIn », « rééc
 ## Ce qui change par rapport à l'original
 
 - Exemples avant/après réécrits en français, pas traduits mot à mot.
-- §1 couvre aussi le slogan « X, sans Y » (« Votre comptabilité au Luxembourg, sans la paperasse. ») et ses cousins « X, autrement », « X, tout simplement ».
+- §1 couvre aussi le slogan « X, sans Y » (« Votre déménagement à Lyon, sans le stress. ») et ses cousins « X, autrement », « X, tout simplement ».
 - §8 respecte l'incise et le tiret de dialogue de la typographie française.
 - §10 « Style nominal en cascade » remplace les mots composés à trait d'union, sans objet en français.
 - §11 ajoute la fausse agentivité (« la solution permet de », « les données révèlent »), reprise de stop-ai-slop-jp.
 - §15 vise les participes présents plaqués (« …, permettant ainsi de »).
 - §21 « Typographie anglaise dans un texte français » remplace la règle sur les guillemets courbes, qui serait fausse en français.
-- §27 Connecteurs logiques en série. §28 Calques de l'anglais.
+- §27 Connecteurs logiques en série. §28 Calques de l'anglais. §29 Faux concret : l'image humaine que n'importe quel concurrent pourrait signer (« quelqu'un qui répond au téléphone »).
 
 ## Installation
 
@@ -41,7 +41,9 @@ Claude Code :
 cp -r humanizer-fr ~/.claude/skills/
 ```
 
-claude.ai : importer le fichier `humanizer-fr.zip` dans les skills de ton compte.
+claude.ai : importer le zip du dossier complet dans les skills de ton compte.
+
+Installe toujours le dossier entier : sans `references/styles/`, le skill tourne avec ses seules règles générales et ignore les fiches de style. Vérifie aussi la copie qu'utilise Claude Code : la version synchronisée depuis claude.ai (`~/.claude/skills/synced/`) peut ne contenir que `SKILL.md`. Dans ce cas, installe une copie locale dans `~/.claude/skills/humanizer-fr/` et désactive la version synchronisée pour éviter deux skills du même nom.
 
 ## Utilisation
 
