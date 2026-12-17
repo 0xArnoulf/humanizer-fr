@@ -52,7 +52,7 @@ Installe toujours le dossier entier : sans `references/styles/`, le skill tourne
 [texte à corriger]
 ```
 
-Sans style précisé, le skill le déduit du texte et dit lequel il a appliqué. Pour calquer ton style personnel, colle d'abord deux ou trois paragraphes que tu as écrits toi-même : l'échantillon prime sur la fiche.
+Sans style précisé, le skill demande d'abord quel type de texte tu veux rédiger ou reformuler, puis te suggère le style qui convient et attend ta confirmation. Si la destination est déjà claire dans ta demande, il saute la question et propose directement un style. En mode fichier ou sans possibilité de répondre, il déduit le style et dit lequel il a appliqué. Pour calquer ton style personnel, colle d'abord deux ou trois paragraphes que tu as écrits toi-même : l'échantillon prime sur la fiche.
 
 ## Licence
 

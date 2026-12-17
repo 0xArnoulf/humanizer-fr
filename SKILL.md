@@ -63,10 +63,11 @@ Chaque style a une fiche dans `references/styles/`. Elle décrit ce que le lecte
 | linkedin | `linkedin.md` | post LinkedIn ou autre réseau social en contexte professionnel |
 | académique | `academique.md` | mémoire, rapport d'alternance ou de stage, dissertation, article de recherche |
 
-1. Si l'utilisateur nomme un style (« en style web », « /humanizer-fr sms »), prends celui-là.
-2. Sinon, déduis-le du texte et de sa destination, et indique en une ligne quel style tu as appliqué.
-3. Si deux styles conviennent et donneraient des résultats très différents (un article de blog peut être journalistique ou naturel), demande à l'utilisateur s'il est là ; sinon, choisis et dis-le.
-4. Lis la fiche avant de repérer les motifs. En cas de conflit, la fiche prime sur les motifs du cœur, et l'échantillon de l'auteur prime sur la fiche.
+1. Si l'utilisateur nomme un style (« en style web », « /humanizer-fr sms »), prends celui-là et passe à la fiche.
+2. Sinon, **demande d'abord quel type de texte il veut rédiger ou reformuler** et pour quel usage (où il sera lu, par qui). Pose une seule question, courte, avec quelques exemples de genres (« un post LinkedIn, un mail pro, une page de site, un mémoire… ? »). Si la demande ou le texte collé donne déjà la destination sans ambiguïté (« mon post LinkedIn », « ce mail à mon client »), ne redemande pas : passe à l'étape suivante.
+3. **Suggère ensuite un style** d'après la réponse : nomme-le, dis en une phrase pourquoi il convient, et propose une alternative seulement si deux styles donneraient des résultats très différents (un article de blog peut être journalistique ou naturel). Laisse l'utilisateur confirmer ou en choisir un autre avant de réécrire.
+4. Si l'utilisateur ne peut pas répondre (mode fichier, appel automatisé, pas de réponse possible), déduis le style du texte et de sa destination, et indique en une ligne celui que tu as appliqué.
+5. Lis la fiche avant de repérer les motifs. En cas de conflit, la fiche prime sur les motifs du cœur, et l'échantillon de l'auteur prime sur la fiche.
 
 **Changer de style.** L'utilisateur peut demander un style différent du genre d'origine (« fais-en un post LinkedIn », « réécris ce mail en SMS »). Adapte alors la structure, la longueur et le registre au style cible, en gardant les faits du texte d'origine sans en ajouter. Si le style cible a besoin d'un fait absent (un prix pour une page web, une date pour un article), demande-le ou écris sans.
 
